@@ -1,0 +1,50 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.continer{
+    position: relative;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    text-align: center;
+    padding-top: 100px;
+    padding-left: 500px;
+    position: absolute;
+}
+
+.my-card{
+    width: 220px;
+    height: 270px;
+    background: linear-gradient(to right, red, yellow, blue);
+    position: absolute;
+    border-radius: 5px;
+    border: 2px solid black;
+    box-shadow: 5px 5px 5px;
+}
+
+.my-card2{
+    width: 220px;
+    height: 270px;
+    background: linear-gradient(to right, blue, white, gray) ;
+    position: absolute;
+    margin-top: 60px;
+    margin-left: 150px;
+    border-radius: 5px;
+    border: 2px solid black;
+    box-shadow: 5px 5px 5px;
+}
+
+.my-card3{
+    width: 220px;
+    height: 270px;
+    background: linear-gradient(to right, rgb(150, 29, 29), rgb(220, 220, 96), rgb(0, 247, 255)) ;
+    position: absolute;
+    margin-top: 120px;
+    margin-left: 300px;
+    border-radius: 5px;
+    border: 2px solid black;
+    box-shadow: 5px 5px 5px;
+}
